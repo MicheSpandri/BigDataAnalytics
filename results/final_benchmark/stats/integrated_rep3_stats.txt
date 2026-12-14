@@ -1,0 +1,240 @@
+2026-12-08 13:25:16
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    458.10%   519.8MiB / 15.23GiB
+spark-worker1   0.08%     114.9MiB / 15.23GiB
+spark-worker2   0.08%     115.7MiB / 15.23GiB
+2026-12-08 13:25:20
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    792.72%   853.3MiB / 15.23GiB
+spark-worker1   444.14%   325.3MiB / 15.23GiB
+spark-worker2   450.61%   328MiB / 15.23GiB
+2026-12-08 13:25:23
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    336.17%   1013MiB / 15.23GiB
+spark-worker1   430.36%   604.9MiB / 15.23GiB
+spark-worker2   510.19%   451.3MiB / 15.23GiB
+2026-12-08 13:25:26
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    30.46%    1.109GiB / 15.23GiB
+spark-worker1   0.92%     594.1MiB / 15.23GiB
+spark-worker2   272.49%   626.1MiB / 15.23GiB
+2026-12-08 13:25:29
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    7.25%     1.174GiB / 15.23GiB
+spark-worker1   468.34%   886.7MiB / 15.23GiB
+spark-worker2   454.77%   823.2MiB / 15.23GiB
+2026-12-08 13:25:32
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    261.21%   1.258GiB / 15.23GiB
+spark-worker1   228.38%   1.431GiB / 15.23GiB
+spark-worker2   304.02%   1.434GiB / 15.23GiB
+2026-12-08 13:25:35
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    140.14%   1.393GiB / 15.23GiB
+spark-worker1   452.02%   1.462GiB / 15.23GiB
+spark-worker2   319.43%   1.555GiB / 15.23GiB
+2026-12-08 13:25:38
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    171.88%   1.532GiB / 15.23GiB
+spark-worker1   289.68%   1.485GiB / 15.23GiB
+spark-worker2   385.48%   1.672GiB / 15.23GiB
+2026-12-08 13:25:41
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    33.51%    1.735GiB / 15.23GiB
+spark-worker1   391.90%   1.57GiB / 15.23GiB
+spark-worker2   187.86%   1.689GiB / 15.23GiB
+2026-12-08 13:25:44
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    810.63%   1.856GiB / 15.23GiB
+spark-worker1   56.92%    1.616GiB / 15.23GiB
+spark-worker2   250.44%   1.841GiB / 15.23GiB
+2026-12-08 13:25:47
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    39.95%    1.795GiB / 15.23GiB
+spark-worker1   390.44%   1.649GiB / 15.23GiB
+spark-worker2   285.37%   1.827GiB / 15.23GiB
+2026-12-08 13:25:50
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    38.11%    1.819GiB / 15.23GiB
+spark-worker1   339.72%   1.707GiB / 15.23GiB
+spark-worker2   308.82%   1.846GiB / 15.23GiB
+2026-12-08 13:25:53
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    424.51%   1.91GiB / 15.23GiB
+spark-worker1   253.88%   1.776GiB / 15.23GiB
+spark-worker2   234.71%   1.876GiB / 15.23GiB
+2026-12-08 13:25:57
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    17.15%    1.927GiB / 15.23GiB
+spark-worker1   655.82%   1.876GiB / 15.23GiB
+spark-worker2   642.42%   2.023GiB / 15.23GiB
+2026-12-08 13:26:00
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    9.84%     1.922GiB / 15.23GiB
+spark-worker1   772.29%   1.97GiB / 15.23GiB
+spark-worker2   782.06%   2.059GiB / 15.23GiB
+2026-12-08 13:26:03
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    3.32%     1.943GiB / 15.23GiB
+spark-worker1   675.42%   2.02GiB / 15.23GiB
+spark-worker2   533.36%   2.081GiB / 15.23GiB
+2026-12-08 13:26:06
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    257.16%   1.982GiB / 15.23GiB
+spark-worker1   556.23%   2.019GiB / 15.23GiB
+spark-worker2   554.91%   2.094GiB / 15.23GiB
+2026-12-08 13:26:09
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    110.35%   2.048GiB / 15.23GiB
+spark-worker1   619.75%   2.058GiB / 15.23GiB
+spark-worker2   423.10%   2.191GiB / 15.23GiB
+2026-12-08 13:26:12
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    3.83%     2.059GiB / 15.23GiB
+spark-worker1   365.18%   1.993GiB / 15.23GiB
+spark-worker2   435.93%   2.312GiB / 15.23GiB
+2026-12-08 13:26:15
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    29.66%    2.116GiB / 15.23GiB
+spark-worker1   439.63%   2.124GiB / 15.23GiB
+spark-worker2   404.01%   2.019GiB / 15.23GiB
+2026-12-08 13:26:19
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    202.18%   2.181GiB / 15.23GiB
+spark-worker1   296.34%   2.193GiB / 15.23GiB
+spark-worker2   253.99%   2.107GiB / 15.23GiB
+2026-12-08 13:26:22
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    136.33%   2.229GiB / 15.23GiB
+spark-worker1   264.85%   2.209GiB / 15.23GiB
+spark-worker2   292.52%   2.124GiB / 15.23GiB
+2026-12-08 13:26:25
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    79.82%    2.246GiB / 15.23GiB
+spark-worker1   210.45%   2.159GiB / 15.23GiB
+spark-worker2   257.02%   2.144GiB / 15.23GiB
+2026-12-08 13:26:28
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    177.03%   2.268GiB / 15.23GiB
+spark-worker1   201.22%   2.161GiB / 15.23GiB
+spark-worker2   199.27%   2.12GiB / 15.23GiB
+2026-12-08 13:26:31
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    139.73%   2.28GiB / 15.23GiB
+spark-worker1   209.79%   2.173GiB / 15.23GiB
+spark-worker2   207.43%   2.135GiB / 15.23GiB
+2026-12-08 13:26:34
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    61.94%    2.284GiB / 15.23GiB
+spark-worker1   181.43%   2.178GiB / 15.23GiB
+spark-worker2   199.26%   2.122GiB / 15.23GiB
+2026-12-08 13:26:37
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    70.35%    2.279GiB / 15.23GiB
+spark-worker1   191.38%   2.192GiB / 15.23GiB
+spark-worker2   173.67%   2.095GiB / 15.23GiB
+2026-12-08 13:26:40
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    89.30%    2.314GiB / 15.23GiB
+spark-worker1   201.99%   2.201GiB / 15.23GiB
+spark-worker2   187.97%   2.107GiB / 15.23GiB
+2026-12-08 13:26:43
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    82.99%    2.334GiB / 15.23GiB
+spark-worker1   197.93%   2.202GiB / 15.23GiB
+spark-worker2   219.09%   2.109GiB / 15.23GiB
+2026-12-08 13:26:46
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    71.02%    2.316GiB / 15.23GiB
+spark-worker1   180.57%   2.203GiB / 15.23GiB
+spark-worker2   195.53%   2.094GiB / 15.23GiB
+2026-12-08 13:26:49
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    61.49%    2.354GiB / 15.23GiB
+spark-worker1   167.38%   2.207GiB / 15.23GiB
+spark-worker2   205.86%   2.164GiB / 15.23GiB
+2026-12-08 13:26:52
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    75.68%    2.382GiB / 15.23GiB
+spark-worker1   198.92%   2.268GiB / 15.23GiB
+spark-worker2   231.82%   2.169GiB / 15.23GiB
+2026-12-08 13:26:55
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    104.22%   2.401GiB / 15.23GiB
+spark-worker1   188.30%   2.27GiB / 15.23GiB
+spark-worker2   165.12%   2.141GiB / 15.23GiB
+2026-12-08 13:26:59
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    38.86%    2.411GiB / 15.23GiB
+spark-worker1   218.85%   2.271GiB / 15.23GiB
+spark-worker2   188.08%   2.14GiB / 15.23GiB
+2026-12-08 13:27:02
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    65.38%    2.448GiB / 15.23GiB
+spark-worker1   151.46%   2.272GiB / 15.23GiB
+spark-worker2   201.10%   2.152GiB / 15.23GiB
+2026-12-08 13:27:05
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    27.94%    2.548GiB / 15.23GiB
+spark-worker1   179.19%   2.355GiB / 15.23GiB
+spark-worker2   200.85%   2.152GiB / 15.23GiB
+2026-12-08 13:27:08
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    42.45%    2.543GiB / 15.23GiB
+spark-worker1   260.49%   2.361GiB / 15.23GiB
+spark-worker2   233.69%   2.176GiB / 15.23GiB
+2026-12-08 13:27:11
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    135.95%   2.565GiB / 15.23GiB
+spark-worker1   238.77%   2.361GiB / 15.23GiB
+spark-worker2   203.06%   2.184GiB / 15.23GiB
+2026-12-08 13:27:14
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    42.72%    2.569GiB / 15.23GiB
+spark-worker1   282.72%   2.391GiB / 15.23GiB
+spark-worker2   286.19%   2.114GiB / 15.23GiB
+2026-12-08 13:27:17
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    57.53%    2.572GiB / 15.23GiB
+spark-worker1   97.90%    2.27GiB / 15.23GiB
+spark-worker2   230.57%   2.156GiB / 15.23GiB
+2026-12-08 13:27:20
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    107.93%   1.364GiB / 15.23GiB
+spark-worker1   256.47%   1.44GiB / 15.23GiB
+spark-worker2   87.86%    1.006GiB / 15.23GiB
+2026-12-08 13:27:23
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    61.55%    1.307GiB / 15.23GiB
+spark-worker1   89.86%    1.14GiB / 15.23GiB
+spark-worker2   99.59%    1023MiB / 15.23GiB
+2026-12-08 13:27:26
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    25.05%    1.32GiB / 15.23GiB
+spark-worker1   86.86%    1.14GiB / 15.23GiB
+spark-worker2   81.62%    1.002GiB / 15.23GiB
+2026-12-08 13:27:29
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    59.86%    1.31GiB / 15.23GiB
+spark-worker1   82.75%    1.141GiB / 15.23GiB
+spark-worker2   81.13%    1.01GiB / 15.23GiB
+2026-12-08 13:27:32
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    53.08%    1.323GiB / 15.23GiB
+spark-worker1   84.51%    1.141GiB / 15.23GiB
+spark-worker2   93.23%    1.013GiB / 15.23GiB
+2026-12-08 13:27:35
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    44.02%    1.355GiB / 15.23GiB
+spark-worker1   78.00%    1.141GiB / 15.23GiB
+spark-worker2   81.31%    1.012GiB / 15.23GiB
+2026-12-08 13:27:39
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    1.74%     1.353GiB / 15.23GiB
+spark-worker1   484.36%   1.096GiB / 15.23GiB
+spark-worker2   163.16%   1022MiB / 15.23GiB
+2026-12-08 13:27:42
+NAME            CPU %     MEM USAGE / LIMIT
+spark-master    53.60%    218.2MiB / 15.23GiB
+spark-worker1   1.18%     120.2MiB / 15.23GiB
+spark-worker2   84.71%    686.5MiB / 15.23GiB

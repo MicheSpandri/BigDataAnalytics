@@ -1,0 +1,77 @@
+services:
+
+  spark-master:
+    build: .
+    image: bigdata-spark
+    container_name: spark-master
+    hostname: spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+      - "4040:4040"
+      - "4041:4041"
+    volumes:
+      - ./shared:/opt/spark/shared
+    networks:
+      - spark-net
+
+  spark-worker1:
+    build: .
+    image: bigdata-spark
+    container_name: spark-worker1
+    hostname: spark-worker1
+    depends_on:
+      - spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --cores
+      - "2"
+      - --memory
+      - "4g"
+      - --webui-port
+      - "8081"
+      - spark://spark-master:7077
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./shared:/opt/spark/shared
+    networks:
+      - spark-net
+
+  spark-worker2:
+    build: .
+    image: bigdata-spark
+    container_name: spark-worker2
+    hostname: spark-worker2
+    depends_on:
+      - spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --cores
+      - "2"
+      - --memory
+      - "4g"
+      - --webui-port
+      - "8081"
+      - spark://spark-master:7077
+    ports:
+      - "8082:8081"
+    volumes:
+      - ./shared:/opt/spark/shared
+    networks:
+      - spark-net
+
+networks:
+  spark-net:
+    name: spark-net

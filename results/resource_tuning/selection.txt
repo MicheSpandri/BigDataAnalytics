@@ -1,0 +1,8 @@
+RESOURCE TUNING RESULT
+
+Executor memory: 2g
+Total executor cores: 4
+Executor cores: 2
+Shuffle partitions: 8
+DataFrame partitions: 4
+AQE: disabled

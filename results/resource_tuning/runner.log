@@ -1,0 +1,288 @@
+Checking experiment environment...
+Environment OK.
+
+==================================================
+UNRECORDED WARM-UP
+==================================================
+Warm-up completed.
+
+##################################################
+STAGE 1: EXECUTOR MEMORY
+##################################################
+
+==================================================
+memory_mem512m_cores2_shuffle200_rep1
+Stage:           memory
+Memory:          512m
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 89.863 s
+
+==================================================
+memory_mem1g_cores2_shuffle200_rep1
+Stage:           memory
+Memory:          1g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 85.686 s
+
+==================================================
+memory_mem2g_cores2_shuffle200_rep1
+Stage:           memory
+Memory:          2g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 83.151 s
+
+==================================================
+memory_mem1g_cores2_shuffle200_rep2
+Stage:           memory
+Memory:          1g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 83.018 s
+
+==================================================
+memory_mem2g_cores2_shuffle200_rep2
+Stage:           memory
+Memory:          2g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 80.033 s
+
+==================================================
+memory_mem512m_cores2_shuffle200_rep2
+Stage:           memory
+Memory:          512m
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 82.177 s
+
+==================================================
+memory_mem2g_cores2_shuffle200_rep3
+Stage:           memory
+Memory:          2g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 79.534 s
+
+==================================================
+memory_mem512m_cores2_shuffle200_rep3
+Stage:           memory
+Memory:          512m
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 82.491 s
+
+==================================================
+memory_mem1g_cores2_shuffle200_rep3
+Stage:           memory
+Memory:          1g
+Executor cores:  1
+Total cores:     2
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 81.322 s
+
+Memory averages:
+1g: 83.342 s mean (3 runs)
+2g: 80.906 s mean (3 runs)
+512m: 84.844 s mean (3 runs)
+
+Selected memory: 2g
+
+##################################################
+STAGE 2: CPU CORES
+##################################################
+
+==================================================
+cores_mem2g_cores4_shuffle200_rep1
+Stage:           cores
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 67.746 s
+
+==================================================
+cores_mem2g_cores4_shuffle200_rep2
+Stage:           cores
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 68.377 s
+
+==================================================
+cores_mem2g_cores4_shuffle200_rep3
+Stage:           cores
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         200
+==================================================
+Status: OK
+External wall time: 67.212 s
+
+CPU averages:
+2 cores: 80.906 s mean (3 runs)
+4 cores: 67.778 s mean (3 runs)
+
+Selected total cores: 4
+
+##################################################
+STAGE 3: SHUFFLE PARTITIONS
+##################################################
+
+==================================================
+shuffle_mem2g_cores4_shuffle2_rep1
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         2
+==================================================
+Status: OK
+External wall time: 67.278 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle4_rep1
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         4
+==================================================
+Status: OK
+External wall time: 67.289 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle8_rep1
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         8
+==================================================
+Status: OK
+External wall time: 67.213 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle4_rep2
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         4
+==================================================
+Status: OK
+External wall time: 68.011 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle8_rep2
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         8
+==================================================
+Status: OK
+External wall time: 67.647 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle2_rep2
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         2
+==================================================
+Status: OK
+External wall time: 67.876 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle8_rep3
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         8
+==================================================
+Status: OK
+External wall time: 67.271 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle2_rep3
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         2
+==================================================
+Status: OK
+External wall time: 67.911 s
+
+==================================================
+shuffle_mem2g_cores4_shuffle4_rep3
+Stage:           shuffle
+Memory:          2g
+Executor cores:  2
+Total cores:     4
+Shuffle:         4
+==================================================
+Status: OK
+External wall time: 67.260 s
+
+Shuffle averages:
+shuffle=2: 67.688 s mean (3 runs)
+shuffle=4: 67.520 s mean (3 runs)
+shuffle=8: 67.377 s mean (3 runs)
+shuffle=200: 67.778 s mean (3 runs)
+
+==================================================
+RESOURCE TUNING COMPLETED
+==================================================
+
+RESOURCE TUNING RESULT
+
+Executor memory: 2g
+Total executor cores: 4
+Executor cores: 2
+Shuffle partitions: 8
+DataFrame partitions: 4
+AQE: disabled
+
+Manifest:
+results/resource_tuning/manifest.csv
+
+Failed runs:
+None

@@ -1,0 +1,107 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 21:12:02 INFO SparkContext: Running Spark version 4.2.0
+26/12/07 21:12:02 INFO SparkContext: OS info Linux, 7.3.6-300.fc45.x86_64, amd64
+26/12/07 21:12:02 INFO SparkContext: Java version 21.0.12+8-LTS
+26/12/07 21:12:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 21:12:02 INFO ResourceUtils: ==============================================================
+26/12/07 21:12:02 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/07 21:12:02 INFO ResourceUtils: ==============================================================
+26/12/07 21:12:02 INFO SparkContext: Submitted application: ForestCoverModelTuning
+26/12/07 21:12:02 INFO SecurityManager: Changing view acls to: spark
+26/12/07 21:12:02 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 21:12:02 INFO SecurityManager: Changing view acls groups to: spark
+26/12/07 21:12:02 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/07 21:12:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/07 21:12:02 INFO Utils: Successfully started service 'sparkDriver' on port 34251.
+26/12/07 21:12:02 INFO SparkEnv: Registering MapOutputTracker
+26/12/07 21:12:02 INFO SparkEnv: Registering BlockManagerMaster
+26/12/07 21:12:02 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/07 21:12:02 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/07 21:12:02 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/07 21:12:02 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-1f2886a6-faeb-4a20-ae88-6018df314a86
+26/12/07 21:12:02 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/07 21:12:02 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/07 21:12:03 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/07 21:12:03 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/07 21:12:03 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/07 21:12:03 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/07 21:12:03 INFO SecurityManager: Changing view acls to: spark
+26/12/07 21:12:03 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 21:12:03 INFO SecurityManager: Changing view acls groups to: spark
+26/12/07 21:12:03 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/07 21:12:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/07 21:12:03 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/07 21:12:03 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.2:7077 after 18 ms (0 ms spent in bootstraps)
+26/12/07 21:12:03 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261207211203-0009
+26/12/07 21:12:03 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207211203-0009/0 on worker-20261207140359-172.18.0.4-41419 (172.18.0.4:41419) with 2 core(s)
+26/12/07 21:12:03 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207211203-0009/0 on hostPort 172.18.0.4:41419 with 2 core(s), 2.0 GiB RAM
+26/12/07 21:12:03 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207211203-0009/1 on worker-20261207140359-172.18.0.3-35185 (172.18.0.3:35185) with 2 core(s)
+26/12/07 21:12:03 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207211203-0009/1 on hostPort 172.18.0.3:35185 with 2 core(s), 2.0 GiB RAM
+26/12/07 21:12:03 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45771.
+26/12/07 21:12:03 INFO NettyBlockTransferService: Server created on spark-master:45771
+26/12/07 21:12:03 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 21:12:03 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 45771, None)
+26/12/07 21:12:03 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207211203-0009/0 is now RUNNING
+26/12/07 21:12:03 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:45771 with 1048.8 MiB RAM, BlockManagerId(driver, spark-master, 45771, None)
+26/12/07 21:12:03 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 45771, None)
+26/12/07 21:12:03 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 45771, None)
+26/12/07 21:12:03 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207211203-0009/1 is now RUNNING
+26/12/07 21:12:03 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/07 21:12:05 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.4:46180) with ID 0, ResourceProfileId 0
+26/12/07 21:12:06 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.3:36222) with ID 1, ResourceProfileId 0
+26/12/07 21:12:06 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.4:42367 with 1048.8 MiB RAM, BlockManagerId(0, 172.18.0.4, 42367, None)
+26/12/07 21:12:06 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.3:37423 with 1048.8 MiB RAM, BlockManagerId(1, 172.18.0.3, 37423, None)
+Training rows: 464652
+Features: 54
+
+CV fold distribution:
++----+------+
+|fold| count|
++----+------+
+|   0|155185|
+|   1|154862|
+|   2|154605|
++----+------+
+
+
+========================================
+RANDOM FOREST CROSS-VALIDATION
+========================================
+
+Random Forest CV results:
+numTrees=30, maxDepth=14, train F1=0.778149, validation F1=0.771534, gap=0.006614, std=0.000843
+numTrees=30, maxDepth=16, train F1=0.804525, validation F1=0.794901, gap=0.009624, std=0.000577
+
+Best Random Forest parameters:
+numTrees: 30
+maxDepth: 16
+Best CV F1: 0.7949010488454255
+CV duration: 184.69 seconds
+
+========================================
+LOGISTIC REGRESSION CROSS-VALIDATION
+========================================
+
+Logistic Regression CV results:
+regParam=0.0, train F1=0.715155, validation F1=0.714826, gap=0.000329, std=0.001547, iterations=[380, 366, 366]
+regParam=0.0001, train F1=0.713991, validation F1=0.713675, gap=0.000316, std=0.001492, iterations=[355, 393, 362]
+
+Best Logistic Regression parameters:
+regParam: 0.0
+Best CV F1: 0.7148264792341251
+CV duration: 325.62 seconds
+
+========================================
+MODEL TUNING SUMMARY
+========================================
+
+Random Forest:
+  numTrees = 30
+  maxDepth = 16
+  CV F1 = 0.794901
+
+Logistic Regression:
+  regParam = 0.0
+  maxIter = 400
+  CV F1 = 0.714826

@@ -1,0 +1,149 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 13:19:40 INFO SparkContext: Running Spark version 4.2.0
+26/12/07 13:19:40 INFO SparkContext: OS info Linux, 7.3.6-300.fc45.x86_64, amd64
+26/12/07 13:19:40 INFO SparkContext: Java version 21.0.12+8-LTS
+26/12/07 13:19:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/07 13:19:40 INFO ResourceUtils: ==============================================================
+26/12/07 13:19:40 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/07 13:19:40 INFO ResourceUtils: ==============================================================
+26/12/07 13:19:40 INFO SparkContext: Submitted application: ForestCoverFinalProject_sequential
+26/12/07 13:19:40 INFO SecurityManager: Changing view acls to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing view acls groups to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/07 13:19:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/07 13:19:40 INFO Utils: Successfully started service 'sparkDriver' on port 44507.
+26/12/07 13:19:40 INFO SparkEnv: Registering MapOutputTracker
+26/12/07 13:19:40 INFO SparkEnv: Registering BlockManagerMaster
+26/12/07 13:19:40 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/07 13:19:40 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/07 13:19:40 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/07 13:19:40 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-2a6bc970-78ae-4de8-98ae-44be4b8dbec5
+26/12/07 13:19:40 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/07 13:19:40 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/07 13:19:40 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/07 13:19:40 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/07 13:19:40 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/07 13:19:40 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/07 13:19:40 INFO SecurityManager: Changing view acls to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing modify acls to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing view acls groups to: spark
+26/12/07 13:19:40 INFO SecurityManager: Changing modify acls groups to: spark
+26/12/07 13:19:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/07 13:19:40 INFO FairSchedulableBuilder: Fair scheduler configuration not found, created default pool: default, schedulingMode: FAIR, minShare: 0, weight: 1
+26/12/07 13:19:40 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/07 13:19:40 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.2:7077 after 17 ms (0 ms spent in bootstraps)
+26/12/07 13:19:41 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261207131941-0016
+26/12/07 13:19:41 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207131941-0016/0 on worker-20261207122659-172.18.0.4-40333 (172.18.0.4:40333) with 2 core(s)
+26/12/07 13:19:41 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207131941-0016/0 on hostPort 172.18.0.4:40333 with 2 core(s), 2.0 GiB RAM
+26/12/07 13:19:41 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261207131941-0016/1 on worker-20261207122658-172.18.0.3-35641 (172.18.0.3:35641) with 2 core(s)
+26/12/07 13:19:41 INFO StandaloneSchedulerBackend: Granted executor ID app-20261207131941-0016/1 on hostPort 172.18.0.3:35641 with 2 core(s), 2.0 GiB RAM
+26/12/07 13:19:41 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33789.
+26/12/07 13:19:41 INFO NettyBlockTransferService: Server created on spark-master:33789
+26/12/07 13:19:41 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/07 13:19:41 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207131941-0016/0 is now RUNNING
+26/12/07 13:19:41 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261207131941-0016/1 is now RUNNING
+26/12/07 13:19:41 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 33789, None)
+26/12/07 13:19:41 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:33789 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 33789, None)
+26/12/07 13:19:41 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 33789, None)
+26/12/07 13:19:41 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 33789, None)
+26/12/07 13:19:41 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/07 13:19:43 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.4:44920) with ID 0, ResourceProfileId 0
+26/12/07 13:19:43 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.3:48056) with ID 1, ResourceProfileId 0
+26/12/07 13:19:43 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.3:39965 with 1048.8 MiB RAM, BlockManagerId(1, 172.18.0.3, 39965, None)
+26/12/07 13:19:43 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.4:43495 with 1048.8 MiB RAM, BlockManagerId(0, 172.18.0.4, 43495, None)
+
+========================================
+EXPERIMENT: sequential
+Partitions: 4
+Shuffle partitions: 4
+========================================
+
+Original rows: 581012
+Columns: 55
+Spark partitions: 4
+
+First five rows:
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+|Elevation|Aspect|Slope|Horizontal_Distance_To_Hydrology|Vertical_Distance_To_Hydrology|Horizontal_Distance_To_Roadways|Hillshade_9am|Hillshade_Noon|Hillshade_3pm|Horizontal_Distance_To_Fire_Points|Wilderness_Area1|Wilderness_Area2|Wilderness_Area3|Wilderness_Area4|Soil_Type1|Soil_Type2|Soil_Type3|Soil_Type4|Soil_Type5|Soil_Type6|Soil_Type7|Soil_Type8|Soil_Type9|Soil_Type10|Soil_Type11|Soil_Type12|Soil_Type13|Soil_Type14|Soil_Type15|Soil_Type16|Soil_Type17|Soil_Type18|Soil_Type19|Soil_Type20|Soil_Type21|Soil_Type22|Soil_Type23|Soil_Type24|Soil_Type25|Soil_Type26|Soil_Type27|Soil_Type28|Soil_Type29|Soil_Type30|Soil_Type31|Soil_Type32|Soil_Type33|Soil_Type34|Soil_Type35|Soil_Type36|Soil_Type37|Soil_Type38|Soil_Type39|Soil_Type40|Cover_Type|
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+|     2960|    49|    9|                             573|                            25|                            990|          224|           220|          129|                               700|               0|               0|               1|               0|         0|         0|         0|         0|         0|         0|         0|         0|         0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          1|          0|          0|          0|          0|          0|          0|          0|          0|          0|         2|
+|     2558|   107|   17|                              30|                            -5|                            902|          247|           217|           92|                               300|               1|               0|               0|               0|         0|         0|         0|         0|         0|         0|         0|         0|         0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          1|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|         2|
+|     3075|   309|   12|                              30|                             6|                           4355|          186|           232|          186|                               997|               1|               0|               0|               0|         0|         0|         0|         0|         0|         0|         0|         0|         0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          1|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|         1|
+|     3235|    39|   22|                             212|                            56|                           4119|          215|           186|           97|                              3162|               1|               0|               0|               0|         0|         0|         0|         0|         0|         0|         0|         0|         0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          1|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|         1|
+|     2759|    92|    6|                              42|                             4|                           1103|          230|           230|          133|                               900|               0|               0|               1|               0|         0|         0|         0|         0|         0|         0|         0|         0|         0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          0|          1|          0|          0|          0|          0|          0|          0|          0|          0|          0|         1|
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+
+
+Cover type distribution:
++----------+------+-------------+---------+
+|Cover_Type| total|avg_elevation|avg_slope|
++----------+------+-------------+---------+
+|         1|211840|      3128.64|    13.13|
+|         2|283301|      2920.94|    13.55|
+|         3| 35754|      2394.51|    20.77|
+|         4|  2747|      2223.94|    18.53|
+|         5|  9493|      2787.42|    16.64|
+|         6| 17367|      2419.18|    19.05|
+|         7| 20510|      3361.93|    14.26|
++----------+------+-------------+---------+
+
+
+Missing values:
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+|Elevation|Aspect|Slope|Horizontal_Distance_To_Hydrology|Vertical_Distance_To_Hydrology|Horizontal_Distance_To_Roadways|Hillshade_9am|Hillshade_Noon|Hillshade_3pm|Horizontal_Distance_To_Fire_Points|Wilderness_Area1|Wilderness_Area2|Wilderness_Area3|Wilderness_Area4|Soil_Type1|Soil_Type2|Soil_Type3|Soil_Type4|Soil_Type5|Soil_Type6|Soil_Type7|Soil_Type8|Soil_Type9|Soil_Type10|Soil_Type11|Soil_Type12|Soil_Type13|Soil_Type14|Soil_Type15|Soil_Type16|Soil_Type17|Soil_Type18|Soil_Type19|Soil_Type20|Soil_Type21|Soil_Type22|Soil_Type23|Soil_Type24|Soil_Type25|Soil_Type26|Soil_Type27|Soil_Type28|Soil_Type29|Soil_Type30|Soil_Type31|Soil_Type32|Soil_Type33|Soil_Type34|Soil_Type35|Soil_Type36|Soil_Type37|Soil_Type38|Soil_Type39|Soil_Type40|Cover_Type|
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+|0        |0     |0    |0                               |0                             |0                              |0            |0             |0            |0                                 |0               |0               |0               |0               |0         |0         |0         |0         |0         |0         |0         |0         |0         |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0          |0         |
++---------+------+-----+--------------------------------+------------------------------+-------------------------------+-------------+--------------+-------------+----------------------------------+----------------+----------------+----------------+----------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------+----------+
+
+
+Summary statistics:
++----------------------------------+------+-------+-------+----+----+
+|feature                           |count |mean   |std    |min |max |
++----------------------------------+------+-------+-------+----+----+
+|Elevation                         |581012|2959.37|279.98 |1859|3858|
+|Aspect                            |581012|155.66 |111.91 |0   |360 |
+|Slope                             |581012|14.1   |7.49   |0   |66  |
+|Horizontal_Distance_To_Hydrology  |581012|269.43 |212.55 |0   |1397|
+|Vertical_Distance_To_Hydrology    |581012|46.42  |58.3   |-173|601 |
+|Horizontal_Distance_To_Roadways   |581012|2350.15|1559.25|0   |7117|
+|Hillshade_9am                     |581012|212.15 |26.77  |0   |254 |
+|Hillshade_Noon                    |581012|223.32 |19.77  |0   |254 |
+|Hillshade_3pm                     |581012|142.53 |38.27  |0   |254 |
+|Horizontal_Distance_To_Fire_Points|581012|1980.29|1324.2 |0   |7173|
++----------------------------------+------+-------+-------+----+----+
+
+Features: 54
+Clean rows: 581012
+
+Training rows: 464815
+Testing rows: 116197
+
+========================================
+PART ONE: SEQUENTIAL EXECUTION
+========================================
+
+STARTING Random Forest with 464815 rows
+Random Forest training finished: 13.26 seconds
+Random Forest evaluation finished
+Random Forest {'model': 'Random Forest', 'training_rows': 464815, 'accuracy': 0.7321961840667143, 'precision': 0.7272364034958472, 'f1': 0.7137121187724976, 'training_time': 13.255640654999297, 'evaluation_time': 2.50312469900382, 'total_time': 15.758765354003117}
+
+STARTING Logistic Regression with 464815 rows
+Logistic Regression training finished: 17.07 seconds
+Logistic Regression evaluation finished
+Logistic Regression {'model': 'Logistic Regression', 'training_rows': 464815, 'accuracy': 0.7138652460906908, 'precision': 0.6992711830840007, 'f1': 0.6974741957931968, 'training_time': 17.065683210996212, 'evaluation_time': 1.2474227270067786, 'total_time': 18.31310593800299}
+
+========================================
+FINAL EXPERIMENT RESULTS
+========================================
++-------------------+-------------+------------------+------------------+------------------+------------------+------------------+------------------+
+|model              |training_rows|accuracy          |precision         |f1                |training_time     |evaluation_time   |total_time        |
++-------------------+-------------+------------------+------------------+------------------+------------------+------------------+------------------+
+|Random Forest      |464815       |0.7321961840667143|0.7272364034958472|0.7137121187724976|13.255640654999297|2.50312469900382  |15.758765354003117|
+|Logistic Regression|464815       |0.7138652460906908|0.6992711830840007|0.6974741957931968|17.065683210996212|1.2474227270067786|18.31310593800299 |
++-------------------+-------------+------------------+------------------+------------------+------------------+------------------+------------------+
+
+
+Experiment: sequential
+Total experiment duration: 34.26 seconds

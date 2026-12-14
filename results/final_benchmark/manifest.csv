@@ -1,0 +1,13 @@
+scenario,rep,run_id,start_ns,end_ns,wall_seconds,status,log_prefix,stats_file
+sequential,1,sequential_rep1,1796731503280977501,1796731636756300528,133.475,OK,results/final_benchmark/logs/sequential_rep1,results/final_benchmark/stats/sequential_rep1_stats.txt
+split_rf,1,split_rf_rep1,1796731648876869809,1796731745397808185,96.521,OK,results/final_benchmark/logs/split_rf_rep1,results/final_benchmark/stats/split_rf_rep1_stats.txt
+split_lr,1,split_lr_rep1,1796731757581046085,1796731868810024160,111.229,OK,results/final_benchmark/logs/split_lr_rep1,results/final_benchmark/stats/split_lr_rep1_stats.txt
+integrated,1,integrated_rep1,1796731881710060549,1796732053760157028,172.050,OK,results/final_benchmark/logs/integrated_rep1,results/final_benchmark/stats/integrated_rep1_stats.txt
+split_rf,2,split_rf_rep2,1796732064750547210,1796732163413813306,98.663,OK,results/final_benchmark/logs/split_rf_rep2,results/final_benchmark/stats/split_rf_rep2_stats.txt
+split_lr,2,split_lr_rep2,1796732173509438003,1796732281192869362,107.683,OK,results/final_benchmark/logs/split_lr_rep2,results/final_benchmark/stats/split_lr_rep2_stats.txt
+integrated,2,integrated_rep2,1796732291512968596,1796732444809780320,153.297,OK,results/final_benchmark/logs/integrated_rep2,results/final_benchmark/stats/integrated_rep2_stats.txt
+sequential,2,sequential_rep2,1796732455936572426,1796732584273479345,128.337,OK,results/final_benchmark/logs/sequential_rep2,results/final_benchmark/stats/sequential_rep2_stats.txt
+split_lr,3,split_lr_rep3,1796732595518900124,1796732706189620988,110.671,OK,results/final_benchmark/logs/split_lr_rep3,results/final_benchmark/stats/split_lr_rep3_stats.txt
+integrated,3,integrated_rep3,1796732716748888250,1796732864148868863,147.400,OK,results/final_benchmark/logs/integrated_rep3,results/final_benchmark/stats/integrated_rep3_stats.txt
+sequential,3,sequential_rep3,1796732875186740351,1796733007667221419,132.480,OK,results/final_benchmark/logs/sequential_rep3,results/final_benchmark/stats/sequential_rep3_stats.txt
+split_rf,3,split_rf_rep3,1796733017977447128,1796733115832017945,97.855,OK,results/final_benchmark/logs/split_rf_rep3,results/final_benchmark/stats/split_rf_rep3_stats.txt
